@@ -196,3 +196,4 @@ _Last synchronised via GitHub Actions on 2025-10-19._
 | 2026-11-30 23:00 UTC | Live CH API check | Archived data/responses/response_live_20261130_2300.json | CH live API |
 | 2026-11-30 23:11 UTC | Weekly CH live check | Archived data/responses/response_weekly_20261130_2311.json | CH live API |
 | 2026-12-07 23:28 UTC | Live CH API check | Archived data/responses/response_live_20261207_2328.json | CH live API |
+| 2026-12-07 23:40 UTC | Weekly CH live check | Archived data/responses/response_weekly_20261207_2340.json | CH live API |
